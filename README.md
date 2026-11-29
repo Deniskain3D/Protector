@@ -122,8 +122,8 @@ Version history:
  **1.8 - Bug fixes, add compatibility filepack for new version of binary compilers / add Useful сake - makes live files for run in old OS (like XP) for files which not runs on these os before / + add correct behavior for layers buffers overflow situation**
 
  **1.9 - Add integrity file disk/ram check option / small bugfixes**
-
- **2.0 - Emprove security**
+ 
+ **2.0 - Emprove security / Add Realtime debug protection (-notprot write alone temporary have no effect, if you need to disable debug protection, use  -notprot with -nointeg option together**
 
 Legal Notice:
 
@@ -143,7 +143,7 @@ protector.exe [options] <target.exe>
  | -nobf              | - disable code obfuscation                     |
  | -nocomp            | - disable compression                          |
  | -nocr              | - disable file encryption                      |
- | -notprot           | - disable debug resistance                     |
+ | -notprot           | - disable dbg resist (work only with -nointeg) |
  | -nodump            | - disable anti-dump (metadata wipe)            |
  | -nointeg           | - disable integrity file disk/ram check        |
  | -nowipe            | - disable IAT metadata wipe                    |
