@@ -1,6 +1,6 @@
  
  
-##                    --- 32bit PE Protector v1.9 ---
+##                    --- 32bit PE Protector v2.0 ---
 ------------------------------------------------------------------------
 This is a tiny cmd tool for protecting Windows executable files (PE32) against static
 analysis, unauthorized copying, and modification.
@@ -73,23 +73,23 @@ Not supported:
 
     PE32+ (64-bit EXE) — will be rejected with an error message.
 
-	.NET assemblies — managed code is not native x86.
+    .NET assemblies — managed code is not native x86.
     
-	Files with an existing TLS section — will be rejected.
+    Files with an existing TLS section — will be rejected.
     
-	Files already protected by other protectors (Themida, VMProtect,
+    Files already protected by other protectors (Themida, VMProtect,
     
-	Enigma, etc.) — behavior is not guaranteed.
+    Enigma, etc.) — behavior is not guaranteed.
     
-	Digitally signed files — the signature becomes invalid.
+    Digitally signed files — the signature becomes invalid.
 
 May not work correctly:
     Files with self-verification of checksums.
-	
+    
     Files with custom exception handlers at load time.
-	
+    
     Exotic builds with a non-standard section layout.
-	
+    
     Files with a very large number of sections (> 32 without using the "large" preset).
 
 Compatible compilers:
@@ -100,9 +100,9 @@ Tested with output from the following compilers:
 
 Not Tested, but potentialy works:
 
-	Borland C++, Watcom C/C++, Delphi (native x86, non-.NET)
+    Borland C++, Watcom C/C++, Delphi (native x86, non-.NET)
     Free Pascal (native x86)
-	    Operation with other compilers is possible but not guaranteed.
+        Operation with other compilers is possible but not guaranteed.
 
 Requirements:
     For processing files: Windows XP or newer, with user privileges for user files.
@@ -122,6 +122,8 @@ Version history:
  **1.8 - Bug fixes, add compatibility filepack for new version of binary compilers / add Useful сake - makes live files for run in old OS (like XP) for files which not runs on these os before / + add correct behavior for layers buffers overflow situation**
 
  **1.9 - Add integrity file disk/ram check option / small bugfixes**
+
+ **2.0 - Emprove security**
 
 Legal Notice:
 
@@ -155,10 +157,10 @@ protector.exe [options] <target.exe>
  | -fsmall            | - small preset   (< 100 KB)                    |
  | -fdefault          | - default preset (100 KB - 1 MB)               |
  | -flarge            | - large preset   (1 MB - 50 MB)                |
-		  
+          
 - **You can combine keys:** *-needkey --nkoneshot -nklimitruns -timetolive*
 - **Default:** *all enabled, preset = default.*
-		  
+          
 **Password chars:** A-Z a-z 0-9 ! @ # $ % ^ & * ( ) _ + = [ ] { } | \ ; : , . < > / ? ~ ` ' - and any byte 1..255
 
 - *Not allowed*    : space, "
@@ -197,7 +199,7 @@ default configuration is used: all mechanisms enabled, preset `default`.
 
 ----------------------------------------------------------------------------
     License type: shareware
-        Copyright Protector v1.9 (c) 2026 by Den aka Quriositer
+        Copyright Protector v2.0 (c) 2026 by Den aka Quriositer
         Contact:
         My telegram: @Quriositer
         
