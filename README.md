@@ -5,7 +5,7 @@
 This is a tiny cmd tool for protecting Windows executable files (PE32) against static
 analysis, unauthorized copying, and modification.
 
- Platform: Windows (x86 / WOW64)
+ Platform: Windows (x86-32 / x86-64 with WOW64)
  Target format: PE32 (32-bit Executable)
 
   Features:
@@ -69,7 +69,7 @@ Supported Formats:
 
 -------------------------------------------------------------------------
 
-Not supported:
+Not supported while:
 
     PE32+ (64-bit EXE) — will be rejected with an error message.
 
