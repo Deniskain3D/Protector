@@ -28,7 +28,7 @@ analysis, unauthorized copying, and modification.
 Advantages over classic packers:
 
     Restoration at launch — the protected code is fully returned to
-    its original state before the program starts running. This preserves
+    it`s original state before the program starts running. This preserves
     compatibility with tools that need the "real" code at execution time.
 
     Modularity — only the required protection layers can be enabled.
