@@ -125,7 +125,7 @@ Version history:
 
  **2.0 - Emprove security / Add Realtime debug protection (-notprot write alone temporary have no effect, if you need to disable debug protection, use  -notprot with -nointeg option together**
 
- **2.1 - Ultimate emprove base level sec, this also must help to pass wrong antivirus alarms on theese files / small code refact / fix**
+ **2.1 - Ultimate emprove base level sec, this also must help to pass wrong antivirus alarms on protected files / small code refact / fix**
 
 Legal Notice:
 
