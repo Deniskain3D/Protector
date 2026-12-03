@@ -1,6 +1,6 @@
  
  
-##                    --- 32bit PE Protector v2.0 ---
+##                    --- 32bit PE Protector v2.1 ---
 ------------------------------------------------------------------------
 This is a tiny cmd tool for protecting Windows executable files (PE32) against static
 analysis, unauthorized copying, and modification.
@@ -69,7 +69,7 @@ Supported Formats:
 
 -------------------------------------------------------------------------
 
-Not supported while:
+Not supported:
 
     PE32+ (64-bit EXE) — will be rejected with an error message.
 
@@ -122,8 +122,10 @@ Version history:
  **1.8 - Bug fixes, add compatibility filepack for new version of binary compilers / add Useful сake - makes live files for run in old OS (like XP) for files which not runs on these os before / + add correct behavior for layers buffers overflow situation**
 
  **1.9 - Add integrity file disk/ram check option / small bugfixes**
- 
+
  **2.0 - Emprove security / Add Realtime debug protection (-notprot write alone temporary have no effect, if you need to disable debug protection, use  -notprot with -nointeg option together**
+
+ **2.1 - Ultimate emprove base level sec, this also must help to pass wrong antivirus alarms on theese files / small code refact / fix**
 
 Legal Notice:
 
@@ -199,7 +201,7 @@ default configuration is used: all mechanisms enabled, preset `default`.
 
 ----------------------------------------------------------------------------
     License type: shareware
-        Copyright Protector v2.0 (c) 2026 by Den aka Quriositer
+        Copyright Protector v2.1 (c) 2026 by Den aka Quriositer
         Contact:
         My telegram: @Quriositer
         
