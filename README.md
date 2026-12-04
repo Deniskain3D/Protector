@@ -130,8 +130,8 @@ Version history:
 Legal Notice:
 
 This tool is intended for protecting your own software. Do not using it to
-circumvent the protection of third-party applications which violates copyright
-law and is subject to prosecution.
+circumvent the protection of third-party applications, because it maybe violate of copyright
+law and call to prosecution for you.
 
 I`m not respose for the result when you use 'protector' eg. damage you hardware or files.
 Use it with apply you brain and remember about you risc.
